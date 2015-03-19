@@ -17,3 +17,7 @@ then install `ezvis` again:
 ```bash
 $ npm install ezvis -g
 ```
+
+## Where can I find examples of configuration files?
+
+See [ezVIS showcase](https://github.com/madec-project/showcase)
