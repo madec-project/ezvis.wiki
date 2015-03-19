@@ -14,6 +14,6 @@ $ npm uninstall ezvisir -g
 
 then install `ezvis` again:
 
-``bash
+```bash
 $ npm install ezvis -g
 ```
