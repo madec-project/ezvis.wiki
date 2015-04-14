@@ -21,3 +21,11 @@ $ npm install ezvis -g
 ## Where can I find examples of configuration files?
 
 See [ezVIS showcase](https://github.com/madec-project/showcase)
+
+## Why doesn't npm stage work to install ezvis ?
+
+According to some `npm` versions, bound to some `node` versions, it happens that the `npm install -g ezvis` does not work (but it's then true for any other npm module).
+
+We encountered the case with node v0.10.3. Problem solved using version 0.10.30 (note the zero at the end).
+
+> *Note:* ezvis should work with version 0.11 and 0.12 too (although this last version is not yet tested). It is mostly developed using node v0.10.28).
