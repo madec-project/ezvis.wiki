@@ -29,3 +29,12 @@ According to some `npm` versions, bound to some `node` versions, it happens that
 We encountered the case with node v0.10.3. Problem solved using version 0.10.30 (note the zero at the end).
 
 > *Note:* ezvis should work with version 0.11 and 0.12 too (although this last version is not yet tested). It is mostly developed using node v0.10.28).
+
+## How to install behind a proxy ?
+
+If you are behind a proxy (let's say `http://proxy.domain.org:8080/`), you need to tell `npm`:
+
+```bash
+$ npm config set https-proxy http://proxy.domain.org:8080/
+$ npm config set strict-ssl false
+```
