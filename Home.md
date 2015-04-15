@@ -38,3 +38,9 @@ If you are behind a proxy (let's say `http://proxy.domain.org:8080/`), you need 
 $ npm config set https-proxy http://proxy.domain.org:8080/
 $ npm config set strict-ssl false
 ```
+
+## A chart (or a facet) on a particular field does not display
+
+If the name of the field is uppercase, change it to lowercase (and don't forget to modify the chart/facet settings too).
+
+See [issue #11 of castor-core](https://github.com/castorjs/castor-core/issues/11).
