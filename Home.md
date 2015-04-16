@@ -44,3 +44,5 @@ $ npm config set strict-ssl false
 If the name of the field is uppercase, change it to lowercase (and don't forget to modify the chart/facet settings too).
 
 See [issue #11 of castor-core](https://github.com/castorjs/castor-core/issues/11).
+
+> *Note:* this is fixed by castor-core@v2.2.2
