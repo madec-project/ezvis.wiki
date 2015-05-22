@@ -46,3 +46,38 @@ If the name of the field is uppercase, change it to lowercase (and don't forget 
 See [issue #11 of castor-core](https://github.com/castorjs/castor-core/issues/11).
 
 > *Note:* this is fixed by castor-core@v2.2.2
+
+## Configuration: how to put several fields of several elements from an array into a string?
+
+From a `content.json` containing, at some level, an array element like:
+
+```json
+{
+ "fA14": [
+  {
+   "s1":{"#text": "Inst Natl Sci Appl"},
+   "s2":{"#text": "GEMPPM, CNRS, UMR 5510, F-69621 Villeurbanne"},
+   "s3":{"#text": "France"}
+  },
+  {
+   "s1":{"#text": "Univ Grenoble 1"},
+   "s2":{"#text": "CNRS, CERMAV, F-38041 Grenoble"},
+   "s3":{"#text": "France"}
+  }
+ ]
+}
+```
+
+To obtain the string: `Inst Natl Sci Appl, GEMPPM, CNRS, UMR 5510, F-69621 Villeurbanne, France; Univ Grenoble 1, CNRS, CERMAV, F-38041 Grenoble, France` in the `documentField` called `completeAffiliation`:
+
+```json
+{
+  "$completeAffiliation" : {
+    "select" : ".fA14 :has(:root > .s1)",
+    "foreach": {
+      "template": "{{s1.#text}}, {{s2.#text}}, {{s3.#text}}"
+    },
+    "join": "; "
+  }
+}
+```
