@@ -39,6 +39,19 @@ $ npm config set https-proxy http://proxy.domain.org:8080/
 $ npm config set strict-ssl false
 ```
 
+## The documents in my file are not all loaded
+
+When you compare the line number of your CSV and the result of http://localhost:3000/compute.json?operator=count&field=wid (in `data.value`), it's different.
+
+Check that no `documentField` is longer than 1000 characters.
+
+If it is the case, and you don't use it as a `fields` for a chart (which shouldn't be the case), add
+
+```json
+   "noindex": true
+```
+ as a property for this `documentField`.
+
 ## A chart (or a facet) on a particular field does not display
 
 If the name of the field is uppercase, change it to lowercase (and don't forget to modify the chart/facet settings too).
