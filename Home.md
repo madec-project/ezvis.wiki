@@ -95,6 +95,12 @@ To obtain the string: `Inst Natl Sci Appl, GEMPPM, CNRS, UMR 5510, F-69621 Ville
 }
 ```
 
+## How to unlock mongoDB
+
+It happens that a MongoDB don't run and produce an error `unexpected shutdown`.
+
+That error is cleared by the removing of the `mongod.lock` file, which may be located in `D:\data\db` if you followed the Windows installation documentation.
+
 ## How to combine arrays in corpusFields and values in flyingFields?
 
 From:
