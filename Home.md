@@ -95,6 +95,15 @@ To obtain the string: `Inst Natl Sci Appl, GEMPPM, CNRS, UMR 5510, F-69621 Ville
 }
 ```
 
+## How to get the error message from MongoDB
+
+Using Windows and MongoDB as a simple executable (double-clicking on `mongod.exe`), it may happen that the window (looking like the command prompt) closes, and does not let MongoDB run (thus, prevents ezVIS to work).
+
+Usually, MongoDB gives an error message, but, as you ran it in its own window, that window is closed as soon as mongod stops.
+To be able to read (and copy-paste) the message, you simply need to run mongod from a normal command prompt, so that the window won't close when mongo has stopped.
+
+Once the command prompt is launched (look for it in Start menu), go to the location of the `mongod.exe` file (ex: `cd d:\`, then `cd d:\mongodb\bin`), and run `mongod` by typing its name, followed by enter.
+
 ## How to unlock mongoDB
 
 It happens that a MongoDB don't run and produce an error `unexpected shutdown`.
